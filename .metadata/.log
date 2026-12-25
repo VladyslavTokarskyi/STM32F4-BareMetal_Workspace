@@ -8639,3 +8639,795 @@ java.lang.IllegalStateException: bundle org.eclipse.equinox.p2.repository is not
 	at org.eclipse.equinox.internal.p2.updatechecker.UpdateChecker.getAvailableRepositories(UpdateChecker.java:168)
 	at org.eclipse.equinox.internal.p2.updatechecker.UpdateChecker.checkForUpdates(UpdateChecker.java:146)
 	at org.eclipse.equinox.internal.p2.updatechecker.UpdateChecker$UpdateCheckThread.run(UpdateChecker.java:83)
+!SESSION 2026-12-22 23:33:36.526 -----------------------------------------------
+eclipse.buildId=Version 2.3.0
+java.version=21.0.12.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY org.eclipse.egit.core 4 0 2026-12-22 23:33:37.369
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.core [447]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.egit.ui 4 0 2026-12-22 23:33:37.373
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.ui [449]
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.attributes; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.attributes; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.lib"
+       org.eclipse.egit.core [447]
+         Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+              org.eclipse.jgit [450]
+                Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+         Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+  Unresolved requirement: Import-Package: org.eclipse.egit.core; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,  org.eclipse.egit.ui.test,  org.eclipse.egit.gitflow.test,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.core.junit"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit 4 0 2026-12-22 23:33:37.373
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit [450]
+  Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit.archive 4 0 2026-12-22 23:33:37.374
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit.archive [451]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.lib; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.lib; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.util.sha1,  org.eclipse.jgit.dircache,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.internal.storage.file,  org.eclipse.jgit.api,  org.eclipse.jgit.attributes,  org.eclipse.jgit.events,  com.googlecode.javaewah,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.util.time"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit.http.apache 4 0 2026-12-22 23:33:37.374
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit.http.apache [453]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.nls; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.nls; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit.ssh.apache 4 0 2026-12-22 23:33:37.375
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit.ssh.apache [454]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.api.errors; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.api.errors; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.lib,  org.eclipse.jgit.errors"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.egit.gitflow 4 0 2026-12-22 23:33:37.375
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.gitflow [478]
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.op; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.op; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui.test,  org.eclipse.egit.ui,  org.eclipse.egit.gitflow,  org.eclipse.egit.gitflow.test,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.github.core,  org.eclipse.egit.core.junit"
+       org.eclipse.egit.core [447]
+         Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+              org.eclipse.jgit [450]
+                Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+         Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.internal.job; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.internal.job; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,org.eclipse.egit.gitflow.ui,org.eclipse.egit.gitflow"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.egit.gitflow.ui 4 0 2026-12-22 23:33:37.376
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.gitflow.ui [479]
+  Unresolved requirement: Import-Package: org.eclipse.egit.core; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,  org.eclipse.egit.ui.test,  org.eclipse.egit.gitflow.test,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.core.junit"
+       org.eclipse.egit.core [447]
+         Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+              org.eclipse.jgit [450]
+                Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+         Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.internal; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.internal; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,  org.eclipse.egit.import,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.gitflow"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-12-22 23:34:53.277
+!MESSAGE Log4j2 initialized with config file C:\Users\tokar\Documents\STM32F4-BareMetal_Workspace\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-12-22 23:34:58.600
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 23:34:59.467
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 23:34:59.467
+!MESSAGE port: 
+!SESSION 2026-12-23 15:53:23.454 -----------------------------------------------
+eclipse.buildId=Version 2.3.0
+java.version=21.0.12.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY org.eclipse.egit.core 4 0 2026-12-23 15:53:24.281
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.core [447]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.egit.ui 4 0 2026-12-23 15:53:24.286
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.ui [449]
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.attributes; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.attributes; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.lib"
+       org.eclipse.egit.core [447]
+         Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+              org.eclipse.jgit [450]
+                Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+         Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+  Unresolved requirement: Import-Package: org.eclipse.egit.core; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,  org.eclipse.egit.ui.test,  org.eclipse.egit.gitflow.test,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.core.junit"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit 4 0 2026-12-23 15:53:24.286
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit [450]
+  Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit.archive 4 0 2026-12-23 15:53:24.287
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit.archive [451]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.lib; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.lib; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.util.sha1,  org.eclipse.jgit.dircache,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.internal.storage.file,  org.eclipse.jgit.api,  org.eclipse.jgit.attributes,  org.eclipse.jgit.events,  com.googlecode.javaewah,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.util.time"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit.http.apache 4 0 2026-12-23 15:53:24.288
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit.http.apache [453]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.nls; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.nls; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit.ssh.apache 4 0 2026-12-23 15:53:24.288
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit.ssh.apache [454]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.api.errors; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.api.errors; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.lib,  org.eclipse.jgit.errors"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.egit.gitflow 4 0 2026-12-23 15:53:24.289
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.gitflow [478]
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.op; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.op; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui.test,  org.eclipse.egit.ui,  org.eclipse.egit.gitflow,  org.eclipse.egit.gitflow.test,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.github.core,  org.eclipse.egit.core.junit"
+       org.eclipse.egit.core [447]
+         Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+              org.eclipse.jgit [450]
+                Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+         Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.internal.job; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.internal.job; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,org.eclipse.egit.gitflow.ui,org.eclipse.egit.gitflow"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.egit.gitflow.ui 4 0 2026-12-23 15:53:24.290
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.gitflow.ui [479]
+  Unresolved requirement: Import-Package: org.eclipse.egit.core; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,  org.eclipse.egit.ui.test,  org.eclipse.egit.gitflow.test,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.core.junit"
+       org.eclipse.egit.core [447]
+         Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+              org.eclipse.jgit [450]
+                Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+         Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.internal; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.internal; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,  org.eclipse.egit.import,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.gitflow"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-12-23 15:53:26.644
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-12-23 15:53:29.611
+!MESSAGE Log4j2 initialized with config file C:\Users\tokar\Documents\STM32F4-BareMetal_Workspace\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-12-23 15:53:34.544
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 15:53:35.762
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 15:53:35.763
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:12:22.451
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:12:22.452
+!MESSAGE port: COM5
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:13:23.988
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:13:23.989
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:13:42.935
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:13:42.936
+!MESSAGE port: COM5
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:13:53.919
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:13:53.920
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:14:10.932
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:14:10.933
+!MESSAGE port: COM5
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:14:16.895
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:14:16.895
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:14:19.907
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 19:14:19.908
+!MESSAGE port: COM5
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-12-23 20:15:13.254
+!MESSAGE Indexed '1_led_toggle_addr_struct' (5 sources, 53 headers) in 0,311 sec: 2.014 declarations; 3.006 references; 0 unresolved inclusions; 1 syntax errors; 0 unresolved names (0 %)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 20:15:45.365
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 20:15:45.365
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 21:26:00.922
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+COM4
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 21:26:00.922
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 21:26:00.923
+!MESSAGE port: COM4
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 21:26:24.089
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 21:26:24.089
+!MESSAGE port: 
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 21:27:14.091
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+COM4
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 21:27:14.092
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-23 21:27:14.092
+!MESSAGE port: COM4
+!SESSION 2026-12-25 21:29:48.189 -----------------------------------------------
+eclipse.buildId=Version 2.3.0
+java.version=21.0.12.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY org.eclipse.egit.core 4 0 2026-12-25 21:29:49.010
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.core [447]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.egit.ui 4 0 2026-12-25 21:29:49.015
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.ui [449]
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.attributes; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.attributes; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.lib"
+       org.eclipse.egit.core [447]
+         Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+              org.eclipse.jgit [450]
+                Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+         Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+  Unresolved requirement: Import-Package: org.eclipse.egit.core; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,  org.eclipse.egit.ui.test,  org.eclipse.egit.gitflow.test,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.core.junit"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit 4 0 2026-12-25 21:29:49.017
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit [450]
+  Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit.archive 4 0 2026-12-25 21:29:49.018
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit.archive [451]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.lib; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.lib; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.util.sha1,  org.eclipse.jgit.dircache,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.internal.storage.file,  org.eclipse.jgit.api,  org.eclipse.jgit.attributes,  org.eclipse.jgit.events,  com.googlecode.javaewah,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.util.time"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit.http.apache 4 0 2026-12-25 21:29:49.019
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit.http.apache [453]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.nls; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.nls; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.jgit.ssh.apache 4 0 2026-12-25 21:29:49.019
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.jgit.ssh.apache [454]
+  Unresolved requirement: Import-Package: org.eclipse.jgit.api.errors; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.api.errors; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.lib,  org.eclipse.jgit.errors"
+       org.eclipse.jgit [450]
+         Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+  Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.egit.gitflow 4 0 2026-12-25 21:29:49.020
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.gitflow [478]
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.internal.job; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.internal.job; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,org.eclipse.egit.gitflow.ui,org.eclipse.egit.gitflow"
+       org.eclipse.egit.core [447]
+         Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+              org.eclipse.jgit [450]
+                Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+         Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.op; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.op; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui.test,  org.eclipse.egit.ui,  org.eclipse.egit.gitflow,  org.eclipse.egit.gitflow.test,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.github.core,  org.eclipse.egit.core.junit"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY org.eclipse.egit.gitflow.ui 4 0 2026-12-25 21:29:49.021
+!MESSAGE FrameworkEvent ERROR
+!STACK 0
+org.osgi.framework.BundleException: Could not resolve module: org.eclipse.egit.gitflow.ui [479]
+  Unresolved requirement: Import-Package: org.eclipse.egit.core.internal; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core.internal; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,  org.eclipse.egit.import,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.gitflow"
+       org.eclipse.egit.core [447]
+         Unresolved requirement: Import-Package: org.eclipse.jgit.api; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.api; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; uses:="org.eclipse.jgit.transport,  org.eclipse.jgit.notes,  org.eclipse.jgit.dircache,  org.eclipse.jgit.lib,  org.eclipse.jgit.revwalk,  org.eclipse.jgit.treewalk.filter,  org.eclipse.jgit.diff,  org.eclipse.jgit.treewalk,  org.eclipse.jgit.util,  org.eclipse.jgit.submodule,  org.eclipse.jgit.api.errors,  org.eclipse.jgit.revwalk.filter,  org.eclipse.jgit.blame,  org.eclipse.jgit.merge"
+              org.eclipse.jgit [450]
+                Unresolved requirement: Require-Capability: osgi.ee; filter:="(&(osgi.ee=JavaSE)(version=25))"
+         Unresolved requirement: Import-Package: org.eclipse.jgit.annotations; version="[8.0.0,8.1.0)"
+           -> Export-Package: org.eclipse.jgit.annotations; bundle-symbolic-name="org.eclipse.jgit"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"
+  Unresolved requirement: Import-Package: org.eclipse.egit.core; version="[8.0.0,8.1.0)"
+    -> Export-Package: org.eclipse.egit.core; bundle-symbolic-name="org.eclipse.egit.core"; bundle-version="8.0.0.202612020050-r"; version="8.0.0"; x-friends:="org.eclipse.egit.ui,  org.eclipse.egit.ui.test,  org.eclipse.egit.gitflow.test,  org.eclipse.egit.gitflow.ui,  org.eclipse.egit.core.junit"
+
+	at org.eclipse.osgi.container.Module.start(Module.java:495)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel$2.run(ModuleContainer.java:2110)
+	at org.eclipse.osgi.internal.framework.EquinoxContainerAdaptor$1$1.execute(EquinoxContainerAdaptor.java:146)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2101)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.incStartLevel(ModuleContainer.java:2041)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.doContainerStartLevel(ModuleContainer.java:2003)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1915)
+	at org.eclipse.osgi.container.ModuleContainer$ContainerStartLevel.dispatchEvent(ModuleContainer.java:1)
+	at org.eclipse.osgi.framework.eventmgr.EventManager.dispatchEvent(EventManager.java:230)
+	at org.eclipse.osgi.framework.eventmgr.EventManager$EventThread.run(EventManager.java:341)
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-12-25 21:31:02.129
+!MESSAGE Log4j2 initialized with config file C:\Users\tokar\Documents\STM32F4-BareMetal_Workspace\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-12-25 21:31:15.136
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 21:31:21.751
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+COM4
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 21:31:21.751
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 21:31:21.752
+!MESSAGE port: COM4
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 22:22:48.909
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+COM4
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 22:22:48.909
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 22:22:48.910
+!MESSAGE port: COM4
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 22:22:48.910
+!MESSAGE port: COM5
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 22:28:55.057
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+COM4
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 22:28:55.058
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 22:28:55.059
+!MESSAGE port: COM4
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 23:32:04.114
+!MESSAGE Executed PowerShell command powershell.exe -Command "Get-CimInstance -ClassName Win32_SerialPort | Select-Object -ExpandProperty DeviceID":
+COM3
+COM4
+COM5
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 23:32:04.114
+!MESSAGE port: COM3
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 23:32:04.114
+!MESSAGE port: COM4
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-25 23:32:04.115
+!MESSAGE port: COM5
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 104 2026-12-25 23:35:19.529
+!MESSAGE Program file does not exist
+!STACK 0
+java.io.FileNotFoundException: C:\Users\tokar\Documents\STM32F4-BareMetal_Workspace\1_led_toggle_addr_struct\Debug\1_led_toggle_addr_struct.elf not found
+	at org.eclipse.cdt.dsf.gdb.launching.LaunchUtils.verifyProgramPath(LaunchUtils.java:130)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.checkBinaryDetails(GdbLaunchDelegate.java:332)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launchDebugSession(GdbLaunchDelegate.java:154)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launchDebugger(GdbLaunchDelegate.java:111)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launch(GdbLaunchDelegate.java:99)
+	at com.st.stm32cube.ide.mcu.debug.launch.DSFDelegate.launch(DSFDelegate.java:335)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:778)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:689)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:1052)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$1.run(DebugUIPlugin.java:1254)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SUBENTRY 1 org.eclipse.cdt.dsf.gdb 4 104 2026-12-25 23:35:19.529
+!MESSAGE C:\Users\tokar\Documents\STM32F4-BareMetal_Workspace\1_led_toggle_addr_struct\Debug\1_led_toggle_addr_struct.elf not found
+!STACK 0
+java.io.FileNotFoundException: C:\Users\tokar\Documents\STM32F4-BareMetal_Workspace\1_led_toggle_addr_struct\Debug\1_led_toggle_addr_struct.elf not found
+	at org.eclipse.cdt.dsf.gdb.launching.LaunchUtils.verifyProgramPath(LaunchUtils.java:130)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.checkBinaryDetails(GdbLaunchDelegate.java:332)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launchDebugSession(GdbLaunchDelegate.java:154)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launchDebugger(GdbLaunchDelegate.java:111)
+	at org.eclipse.cdt.dsf.gdb.launching.GdbLaunchDelegate.launch(GdbLaunchDelegate.java:99)
+	at com.st.stm32cube.ide.mcu.debug.launch.DSFDelegate.launch(DSFDelegate.java:335)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:778)
+	at org.eclipse.debug.internal.core.LaunchConfiguration.launch(LaunchConfiguration.java:689)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin.buildAndLaunch(DebugUIPlugin.java:1052)
+	at org.eclipse.debug.internal.ui.DebugUIPlugin$1.run(DebugUIPlugin.java:1254)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)

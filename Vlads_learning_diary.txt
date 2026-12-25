@@ -2,3 +2,7 @@
 
 0x stands for hexadecimal form;
 RCC = resetting clock control;
+
+22/12/2026 
+direction register sets pin either to input or output
+data register is used to store data if it is input it would store input if its you would write in it

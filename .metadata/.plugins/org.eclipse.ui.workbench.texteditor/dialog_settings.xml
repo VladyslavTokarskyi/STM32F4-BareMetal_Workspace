@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="java.lang.Class">
+		<item key="selection" value="GPIOD_MODE_R  |= (1U&lt;&lt;30);"/>
+		<list key="findhistory">
+			<item value="GPIOD_MODE_R  |= (1U&lt;&lt;30);"/>
+			<item value="//typedef struct"/>
+			<item value=""/>
+		</list>
+	</section>
+</section>
